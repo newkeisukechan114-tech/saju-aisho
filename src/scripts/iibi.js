@@ -34,7 +34,7 @@ export function initIibi(me) {
       const isToday = y === now.getFullYear() && m === now.getMonth() + 1 && d === now.getDate();
       const past = new Date(y, m - 1, d) < new Date(now.getFullYear(), now.getMonth(), now.getDate());
       if (k === 'gou' && !past) gous.push(d);
-      h += `<span class="iibi-d${k ? ' k-' + k : ''}${isToday ? ' today' : ''}${past ? ' past' : ''}" ${k ? `title="${KIND[k][1]}"` : ''}>${d}${k ? `<i>${KIND[k][0]}</i>` : ''}</span>`;
+      h += `<span class="iibi-d${k ? ' k-' + k : ''}${isToday ? ' is-today' : ''}${past ? ' past' : ''}" ${k ? `title="${KIND[k][1]}"` : ''}>${d}${k ? `<i>${KIND[k][0]}</i>` : ''}</span>`;
     }
     document.getElementById('iibi-cal').innerHTML = h;
     document.getElementById('iibi-best').innerHTML = gous.length

@@ -663,7 +663,7 @@ html.intro-seen .intro { display: none; }
 .iibi-d.k-tell i { color: #e08a7e; }
 .iibi-d.k-rest { background: rgba(92,82,136,.25); }
 .iibi-d.k-rest i { color: #a99be0; }
-.iibi-d.today { outline: 2px solid var(--ivory); outline-offset: -2px; }
+.iibi-d.is-today { outline: 2px solid var(--ivory); outline-offset: -2px; }
 .iibi-d.past { opacity: .4; }
 .iibi-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 12.5px; color: var(--muted); }
 @media (max-width: 480px) {
