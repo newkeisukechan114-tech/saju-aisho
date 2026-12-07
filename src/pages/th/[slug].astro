@@ -37,9 +37,7 @@ const dest = site + path;
   <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0a0e;color:#EEE7D7;font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;text-align:center}a{color:#D4B26C}</style>
 </head>
 <body>
-  <p>記事へ移動しています…<br /><a href={path}>移動しない場合はこちら</a></p>
-  <script is:inline define:vars={{ path }}>
-    addEventListener('load', function () { setTimeout(function () { location.replace(path); }, 700); });
-  </script>
+  <p>記事へ移動しています…<br /><a id="th-go" href={path}>移動しない場合はこちら</a></p>
+  <script is:inline src="/th-go.js" defer></script>
 </body>
 </html>
