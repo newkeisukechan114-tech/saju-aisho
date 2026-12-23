@@ -88,7 +88,7 @@ draft: false
 
 ## 自分のサジュを調べてみる
 
-自分の日主や日柱、五行のバランスは、[個人占い](/kojin/)で、生年月日を入れると無料で調べられます。ほかの占いとの違いは、[六星占術とサジュの違い](/articles/rokusei-saju/)、[サジュと算命学の違い](/articles/saju-sanmeigaku-chigai/)、[サジュと星座占いの違い](/articles/saju-seiza-chigai/)でも紹介しています。
+自分の日主や日柱、五行のバランスは、[個人占い](/kojin/)で、生年月日を入れると無料で調べられます。ほかの占いとの違いは、[六星占術とサジュの違い](/articles/rokusei-saju/)、[サジュと算命学の違い](/articles/saju-sanmeigaku-chigai/)、[サジュと星座占いの違い](/articles/saju-seiza-chigai/)でも紹介しています。月・地球・太陽の12タイプで知られる占いとの違いは、[天星術とサジュの違い](/articles/tenseijutsu-saju/)をどうぞ。
 
 ## ふたつの占いで迷ったら
 
