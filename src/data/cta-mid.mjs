@@ -37,4 +37,14 @@ export const CTA_MID = {
     heading: 'まずは、口コミを読むだけでも大丈夫',
     text: '話し方の雰囲気は、占い師のプロフィールや口コミでわかります。合いそうな人が見つかってから、相談するかどうかを決めてください。',
   },
+  kidokumushimid: {
+    slug: 'kidoku-mushi-denwa', bottom: 'kidokumushibottom',
+    heading: '待つあいだの気持ちを、だれかに聞いてもらうなら',
+    text: '相手の連絡のくせがわかっても、待つ時間の不安は残るものです。恋愛の相談を受けている占い師を、口コミや1分の料金で比べて選べます。まずはクーポンの範囲で、聞きたいことをひとつだけ。',
+  },
+  nenmatsudenwamid: {
+    slug: 'nenmatsu-denwa', bottom: 'nenmatsudenwabottom',
+    heading: 'お正月休みに、話を聞いてもらうなら',
+    text: '「今すぐ相談可能」の占い師を、口コミや1分の料金で比べて選べます。クーポンの期限は登録から1週間なので、相談したい日を決めてから登録してください。',
+  },
 };
