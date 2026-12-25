@@ -13,9 +13,19 @@ draft: false
 
 この記事では、**状況別の聞き方の例文**、**10分の使い方**、**料金の目安**、**頼りすぎないための約束**を紹介します。
 
+<figure>
+  <img src="/images/articles/fukuen-denwa-hero.svg" alt="夜、電話を耳にあてている人のイラスト。左の吹き出しには絡まった糸、右には質問をひとつだけ書いたメモがあり、もやもやがひとつの質問にまとまる様子を表している" width="960" height="480" loading="lazy" />
+  <figcaption>イラスト：運営者作成</figcaption>
+</figure>
+
 ## 先に確かめたい、相談しないほうがいいとき
 
 次のようなときは、占いより先に考えたいことがあります。
+
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/fukuen-denwa-check.svg" alt="相談の前に確認する4つのこと。連絡しないでと言われている、暴力や強い束縛を受けていた、眠れない・食べられない日が続いている、生活費を削らないと料金を払えない。1つでもあれば占いより先に公的な窓口や頼れる人へ。1つもなければ聞くことをひとつ決めて相談へ" width="720" height="958" loading="lazy" />
+  <figcaption>相談の前のチェック（運営者作成）</figcaption>
+</figure>
 
 - **相手から「連絡しないでほしい」と言われている**：占いでどんな結果が出ても、相手の気持ちが優先です。連絡はひかえましょう。
 - **相手から暴力や、強い束縛を受けていた**：復縁を考える前に、配偶者暴力相談支援センターなどの公的な窓口や、信頼できる人に話してください。
@@ -27,6 +37,11 @@ draft: false
 ## 「復縁できますか？」を、次の行動が決まる聞き方に変える
 
 聞き方を少し変えるだけで、電話のあとに残るものが変わります。コツは、「はい・いいえ」で終わる質問を、**自分がどう動くかを考えられる質問**にすることです。
+
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/fukuen-denwa-question.svg" alt="聞き方のちがいの図。答えを待つ質問「復縁できますか？」は「できる」「難しい」で終わり、次に何をするかわからない。自分が動ける質問「私が見直すといいことは？」は考えるヒントが返り、次の一歩が決めやすい" width="720" height="800" loading="lazy" />
+  <figcaption>聞き方のちがい（運営者作成）</figcaption>
+</figure>
 
 | つい聞きたくなること | おすすめの聞き方 |
 |---|---|
@@ -40,6 +55,11 @@ draft: false
 ## 状況別・相談の切り出し方の例文
 
 最初のひとことで「状況」と「聞きたいこと」を伝えると、すぐ本題に入れます。自分に近いものを選んで、言葉を置きかえて使ってください。
+
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/fukuen-denwa-situation.svg" alt="状況別に聞くといいことの一覧図。別れて間もないなら今の過ごし方、返事がないなら待つか区切るか、相手に新しい恋人がいるなら気持ちとの付き合い方、自分から別れを告げたなら気持ちの伝え方、今も会う機会があるなら話せる関係への最初の一歩" width="720" height="802" loading="lazy" />
+  <figcaption>状況別・聞くといいこと（運営者作成）</figcaption>
+</figure>
 
 ### 別れて間もないとき
 
@@ -69,8 +89,8 @@ draft: false
 
 はじめての相談なら、まずは10分を目安にすると、料金の見通しが立てやすくなります。話す順番を決めておきましょう。
 
-<figure>
-  <img src="/images/articles/fukuen-denwa-10min.svg" alt="復縁の相談を10分で進める流れの図。0分から2分は状況を伝える、2分から7分はいちばん聞きたいことを聞く、7分から10分は次にすることを1つ決める" width="960" height="360" loading="lazy" />
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/fukuen-denwa-timeline.svg" alt="復縁の相談・10分の時間配分。0分から2分は状況を伝える、2分から7分はいちばん聞きたいことをひとつだけ聞く、7分から10分は次の一歩を決める" width="720" height="908" loading="lazy" />
   <figcaption>復縁の相談・10分の使い方（運営者作成）</figcaption>
 </figure>
 
@@ -94,6 +114,11 @@ draft: false
 
 当サイトで紹介しているココナラ電話占いを例に、かかる料金を計算してみます。鑑定料は1分100円（税込）からで、占い師ごとに違います。
 
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/fukuen-denwa-price.svg" alt="3,000円クーポンを使った場合の料金の棒グラフ。10分なら1分100円で1,000円、200円で2,000円、300円で3,000円となり、すべて自己負担0円。20分なら1分100円で2,000円は自己負担0円、200円で4,000円は自己負担1,000円、300円で6,000円は自己負担3,000円" width="720" height="972" loading="lazy" />
+  <figcaption>クーポンを使った場合の鑑定料の目安（運営者作成）</figcaption>
+</figure>
+
 | 1分の料金 | 10分話した場合 | 20分話した場合 |
 |---|---|---|
 | 100円 | 1,000円 | 2,000円 |
@@ -113,6 +138,11 @@ draft: false
 ## 頼りすぎないための、3つの約束
 
 復縁の悩みは、不安になるたびに誰かに聞きたくなるものです。相談を始める前に、自分と約束をしておきましょう。
+
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/fukuen-denwa-promise.svg" alt="頼りすぎないための3つの約束。同じ質問をくり返さない、金額を先に決める、その場で決めない" width="720" height="708" loading="lazy" />
+  <figcaption>頼りすぎないための3つの約束（運営者作成）</figcaption>
+</figure>
 
 1. **同じ質問は、状況が変わるまでしない**：占い師を変えて何度も聞くと、答えが増えて、かえって迷いやすくなります。
 2. **1か月に使う金額を、先に決める**：決めた金額に届いたら、その月はおしまいにします。
