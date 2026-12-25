@@ -2,11 +2,14 @@
 import { saju, mod, CORNERS, pillarHTML, barsHTML } from './saju-calc.js';
 import { initBirthInputs } from './birth-input.js';
 import { STEMS, STEM_KO, BRANCHES, BRANCH_KO, ANIMALS, EL, EL_VAR, stemEl, BRANCH_EL, STEM_INFO, STEM_SLUG, STEM_FULL } from '../data/saju-data.js';
-import { ctaHTML, shareRowHTML, initShare } from './result-cta.js';
+import { ctaHTML, ctaMiniHTML, shareRowHTML, initShare } from './result-cta.js';
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const AFF = document.getElementById('result')?.dataset.aff || '';
 const PX = document.getElementById('result')?.dataset.px || '';
+// A8の計測画像は、このページで1回だけ読み込む（もう一度占っても、2回目以降は付けない）
+let pxLoaded = false;
+const pxOnce = () => { if (pxLoaded || !PX) return ''; pxLoaded = true; return PX; };
 function branchRel(a, b) {
   if (a === b) return 'same';
   if ((a + b) % 12 === 1) return 'rokugo';
@@ -63,6 +66,13 @@ function title(score) {
   if (score >= 70) return ['育てるほど深まる縁', '時間をかけるほど良さが見えてくる関係。焦らず、言葉を交わす回数を増やしましょう。'];
   if (score >= 60) return ['違いを学び合う関係', '性質の違いが、お互いを成長させる組み合わせ。違いを責めずに面白がるのが鍵です。'];
   return ['試練を越えて結ばれる縁', 'ぶつかる場面もある分、乗り越えたときの結びつきは強い組み合わせです。'];
+}
+
+// 点数直後の案内の文章。境目は title() の称号の区分に合わせる（80点以上・60〜79点・60点未満）
+function topCta(score) {
+  if (score >= 80) return ['相性のよさを、次の一歩につなげるなら', '生まれ持った相性はよい組み合わせです。今のお相手の気持ちや、距離の縮め方は、占い師に状況を話して相談できます。'];
+  if (score >= 60) return ['このふたりが、次に聞いておきたいこと', '合うところも、すれ違いやすいところもある組み合わせです。今の状況に合わせた関わり方を、占い師に相談できます。'];
+  return ['点数だけでは、ふたりのことは決まりません', '違いがあるからこそ、関わり方が大切な組み合わせです。気になっていることを1つ、占い師に聞いてみませんか。'];
 }
 
 /* ---------- 画面の組み立て ---------- */
@@ -173,6 +183,7 @@ function render() {
       <div class="score gold-text">${c.score}<small>点</small></div>
       <h2>${t[0]}</h2><p>${t[1]}</p>
     </div>
+    ${(([h, tx]) => ctaMiniHTML({ aff: AFF, px: pxOnce(), id1: 'shindantop', corners: CORNERS, heading: h, text: tx }))(topCta(c.score))}
     <div class="charts">${panel('あなた', A)}${panel('お相手', B)}</div>
     <div class="reading frame">${CORNERS}
       <div class="sec-head"><span class="en">Reading</span><h3>4つの観点で読み解く</h3></div>
@@ -182,7 +193,7 @@ function render() {
       <div class="sec-head"><span class="en">Caution</span><h3>このふたりが気をつけたい3つのポイント</h3><p>相性に良い悪いはありません。つまずきやすい場所を先に知っておくと、ふたりの関係は長続きします。</p></div>
       <ol class="points">${pts.map((p, i) => `<li><span class="num">${['壹', '貳', '參'][i]}</span><div><h4>${p[0]}</h4><p>${p[1]}</p><p class="tip"><b>ふたりでできること</b>${p[2]}</p></div></li>`).join('')}</ol>
     </div>
-    ${ctaHTML({ aff: AFF, px: PX, corners: CORNERS, heading: 'このポイント、お相手の本当の気持ちは<br>占い師に直接聞けます', text: 'クンハプで分かるのは、ふたりが生まれ持った気質です。お相手が今どう感じているか、この先どう動けばいいかは、あなたたちの状況を聞いたうえで占い師が具体的に答えてくれます。', asks: pts.map(p => p[3]) })}
+    ${ctaHTML({ aff: AFF, px: '', id1: 'shindanbottom', corners: CORNERS, heading: 'このポイント、お相手の本当の気持ちは<br>占い師に直接聞けます', text: 'クンハプで分かるのは、ふたりが生まれ持った気質です。お相手が今どう感じているか、この先どう動けばいいかは、あなたたちの状況を聞いたうえで占い師が具体的に答えてくれます。', asks: pts.map(p => p[3]) })}
     ${shareRowHTML()}`;
   $('copy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(lastText); $('copied').textContent = 'コピーしました。SNSに貼り付けてシェアできます。'; }

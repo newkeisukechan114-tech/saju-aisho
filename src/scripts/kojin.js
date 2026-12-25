@@ -3,7 +3,7 @@ import { saju, tengod, CORNERS, pillarHTML, barsHTML } from './saju-calc.js';
 import { initBirthInputs } from './birth-input.js';
 import { STEMS, STEM_KO, EL, stemEl, STEM_INFO, STEM_SLUG, STEM_FULL, BRANCHES } from '../data/saju-data.js';
 import { pairSlug } from '../data/pair-data.js';
-import { ctaHTML, shareRowHTML, initShare } from './result-cta.js';
+import { ctaHTML, ctaMiniHTML, shareRowHTML, initShare } from './result-cta.js';
 import { type16HTML, initType16, KAIWAI } from './type16.js';
 import { memoHTML, initMemo } from './memo.js';
 import { iibiHTML, initIibi } from './iibi.js';
@@ -11,6 +11,9 @@ import { iibiHTML, initIibi } from './iibi.js';
 const $ = id => document.getElementById(id);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const AFF = $('result')?.dataset.aff || '', PX = $('result')?.dataset.px || '';
+// A8の計測画像は、このページで1回だけ読み込む（もう一度占っても、2回目以降は付けない）
+let pxLoaded = false;
+const pxOnce = () => { if (pxLoaded || !PX) return ''; pxLoaded = true; return PX; };
 const ELC = ['#5E9C80', '#C9665B', '#D3A64A', '#DCD8CC', '#6178AE'];
 
 const EL_TRAIT = ['向上心とやさしさ', '情熱と表現力', '安定感と包容力', '決断力と誠実さ', '知性と柔軟さ'];
@@ -66,7 +69,7 @@ function render() {
   last = { P, s, strong, weak, main };
   const me = STEM_INFO[s][1].split('。')[0];
   shareText = `わたしの日主は「${STEMS[s]}（${STEM_INFO[s][0]}タイプ）」。\nひと言でいうと「${me}」。\nちなみに「${KAIWAI[s]}」らしいです。\n\n生年月日だけで、韓国のサジュを無料で占えます▼\nhttps://saju-aisho.com/kojin/\n#サジュ #韓国占い`;
-  const cta = ctaHTML({ aff: AFF, px: PX, corners: CORNERS,
+  const cta = ctaHTML({ aff: AFF, px: '', id1: 'kojinbottom', corners: CORNERS,
     heading: `${STEM_FULL[s]}のあなたが、<br>この先どう動くといいか`,
     text: `この占いでわかるのは、生まれ持った気質と、今月・2027年の流れの入口です。今月は「${mtg}」の星がめぐる時期。恋愛や仕事でいま迷っていることを、あなたの状況に合わせて占い師が具体的に読み解いてくれます。`,
     asks: [`${STEM_FULL[s]}の私が、今月（${mtg}の時期）に恋愛で意識するといいことは？`, `2027年は「${ytg}」の年。どの時期に動くといいですか？`, `足りない「${weak.map(i => EL[i]).join('・')}」の五行を補うには、どう過ごすといいですか？`] });
@@ -77,6 +80,7 @@ function render() {
       <div class="score gold-text">${STEMS[s]}<small>${STEM_KO[s]}</small></div>
       <h2>${STEM_FULL[s]}｜${STEM_INFO[s][0]}タイプ</h2><p>${STEM_INFO[s][1]}</p><p class="kaiwai">ちなみに、あなたは<b>「${KAIWAI[s]}」</b>かもしれません。<a href="/kaiwai/">ほかの界隈も見てみる →</a></p>
     </div>
+    ${ctaMiniHTML({ aff: AFF, px: pxOnce(), id1: 'kojintop', corners: CORNERS, heading: '自分のことがわかったら、次は気になる相手のこと', text: `${STEM_FULL[s]}のあなたと、気になる人との今の関係や、相手の気持ちは、占い師に状況を話して相談できます。` })}
     <div class="charts one"><div class="panel frame">${CORNERS}<h3>あなたの四柱</h3>${pillarHTML(P)}<div class="dm">五行は「${EL[e]}」・陰陽は「${s % 2 ? '陰' : '陽'}」</div>${barsHTML(P.count)}<a class="dm-link" href="/articles/${STEM_SLUG[s]}/">${STEM_FULL[s]}の性格と恋愛傾向をくわしく読む →</a><a class="dm-link" href="/articles/nicchu-60/#d${String(((6 * s - 5 * P.day.b) % 60 + 60) % 60 + 1).padStart(2, '0')}">あなたの日柱「${STEMS[s]}${BRANCHES[P.day.b]}」の二つ名を見る →</a></div></div>
     <div class="reading frame">${CORNERS}
       <div class="sec-head"><span class="en">Reading</span><h3>あなたのサジュを読み解く</h3></div>

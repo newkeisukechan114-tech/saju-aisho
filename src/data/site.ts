@@ -28,3 +28,11 @@ export const SITE = {
   },
   categories: CATEGORIES,
 };
+
+// 広告URL（px.a8.net）の末尾に、広告の場所を表す id1 を付ける（A8の仕様：半角英数字のみ・50バイト以内）。
+// 計測画像（coconalaPixel）には付けない。生年月日・点数・診断結果は入れない。
+export function withId1(url: string, id1?: string): string {
+  if (!url || !id1) return url;
+  if (!/^[A-Za-z0-9]{1,50}$/.test(id1)) throw new Error(`id1 は半角英数字50字以内にしてください: ${id1}`);
+  return `${url}&id1=${id1}`;
+}
