@@ -3,6 +3,7 @@ title: 失恋から立ち直るには？日主別・落ち込み方のくせと�
 description: 失恋したあと、どう過ごせば少しずつ元気になれる？韓国の占いサジュ（四柱推命）の日主10タイプ別に、落ち込み方のくせと元気を取り戻す過ごし方、立ち直るまでの3つの段階、次の恋が動きやすい時期の見方を紹介します。
 category: 恋愛の悩み
 publishedAt: 2026-11-17
+updatedAt: 2026-12-25
 pr: true
 draft: false
 ---
@@ -22,8 +23,13 @@ draft: false
 
 立ち直るまでの道のりは、まっすぐではありません。元気になったと思った翌日に、また落ち込むこともあります。目安として、3つの段階を知っておくと、「いまはこの段階にいるんだ」と少し落ち着いて過ごせます。
 
-<figure>
-  <img src="/images/articles/shitsuren-steps.svg" alt="失恋から立ち直るまでの3つの段階の図。受け止める、整える、次へ動く" width="960" height="380" loading="lazy" />
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/shitsuren-wave.svg" alt="失恋後の気持ちの動きのイメージ図。上がったり下がったりをくり返しながら、少しずつ上向いていく。また落ち込む日があっても大丈夫" width="720" height="586" loading="lazy" />
+  <figcaption>気持ちの動きのイメージ（運営者作成）</figcaption>
+</figure>
+
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/shitsuren-steps3.svg" alt="失恋から立ち直るまでの3つの段階。1 受け止める、2 整える、3 次へ動く" width="720" height="652" loading="lazy" />
   <figcaption>立ち直るまでの3つの段階（運営者作成）</figcaption>
 </figure>
 
@@ -45,6 +51,11 @@ draft: false
 
 日主は、生まれ持った気質を表します。落ち込み方にも、日主ごとのくせが出やすいものです。
 
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/shitsuren-rest.svg" alt="日主別の元気の取り戻し方。甲木は朝の散歩で体を動かす、乙木は好きな花を部屋に飾る、丙火は友達と明るい場所へ、丁火は気持ちを日記に書く、戊土はいつもの日課を続ける、己土はゆっくり味わって食べる、庚金は部屋を片づける、辛金は肌や髪を手入れする、壬水は行ったことのない場所へ、癸水はお風呂に入ってよく眠る" width="720" height="1010" loading="lazy" />
+  <figcaption>日主別・元気の取り戻し方（運営者作成）</figcaption>
+</figure>
+
 | 日主 | 落ち込み方のくせ | 元気を取り戻す過ごし方 |
 |---|---|---|
 | 甲木（大樹） | 「なぜ」を考え続ける | 朝の散歩で、体を動かす |
@@ -57,11 +68,6 @@ draft: false
 | 辛金（宝石） | 傷ついた気持ちを隠す | 肌や髪を、ていねいに手入れする |
 | 壬水（大海） | 気をまぎらわせようと予定を詰める | 行ったことのない場所へ、旅に出る |
 | 癸水（雨露） | 相手の気持ちを想像して疲れる | 温かいお風呂で、よく眠る |
-
-<figure>
-  <img src="/images/articles/shitsuren-10types.svg" alt="日主10タイプ別の、失恋したときに元気を取り戻す過ごし方の一覧" width="960" height="620" loading="lazy" />
-  <figcaption>日主別・元気を取り戻す過ごし方（運営者作成）</figcaption>
-</figure>
 
 ### 木の日主（甲木・乙木）
 
@@ -99,8 +105,15 @@ draft: false
 
 ## ひとりで抱えきれないときは
 
+<figure style="max-width:520px;margin-inline:auto">
+  <img src="/images/articles/shitsuren-help.svg" alt="つらさに合わせた頼り先。さみしい、話したいときは家族や友人に話す。気持ちを整理したいときは占い師に話すのもひとつ。眠れない、食べられないなどつらい日が続いているときは医療機関や相談窓口へ" width="720" height="860" loading="lazy" />
+  <figcaption>つらさに合わせた、3つの頼り先（運営者作成）</figcaption>
+</figure>
+
 失恋の悲しみは、時間が少しずつやわらげてくれます。それでも、「誰かに話を聞いてほしい」「この先どうしたらいいのか、客観的な意見がほしい」と感じることもあるでしょう。
+
+眠れない、食べられない、消えてしまいたいと感じる。そんなときは、占いではなく、専門の窓口を頼ってください。厚生労働省の「[まもろうよ こころ](https://www.mhlw.go.jp/mamorouyokokoro/)」で、電話やSNSで話を聞いてもらえる窓口を探せます。
 
 電話占いでは、夜遅くでも占い師に話を聞いてもらえます。「この恋から、何を学べばいい？」「次の恋が動きやすいのはいつ？」と、自分の気持ちを整理するきっかけとして使うこともできます。
 
-雨のあとには、必ず晴れの日が来ます。自分に合った過ごし方で、ゆっくり元気を取り戻してください。
+雨の日があっても、晴れる日は少しずつ増えていきます。自分に合った過ごし方で、ゆっくり元気を取り戻してください。
