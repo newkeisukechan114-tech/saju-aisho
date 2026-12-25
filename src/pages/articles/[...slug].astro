@@ -10,6 +10,7 @@ import { getCollection } from 'astro:content';
 import fs from 'node:fs';
 import PostCard from '../../components/PostCard.astro';
 import { relatedOf, genresOf, GENRE_NAME } from '../../data/genres';
+import { CTA_MID } from '../../data/cta-mid.mjs';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
@@ -25,6 +26,8 @@ const ogImage = fs.existsSync(`public/og/${entry.slug}.jpg`) ? `/og/${entry.slug
 // 関連記事：同じ趣味嗜好ジャンル → 同じ日主 → 同じカテゴリ の順でおすすめ
 const all = (await getCollection('articles', ({ data }) => !data.draft));
 const related = relatedOf(entry, all, 4);
+// 本文中に案内がある記事：下の案内に id1 を付け、計測画像は本文中の案内でだけ読み込む
+const mid = Object.values(CTA_MID).find((c) => c.slug === entry.slug);
 const myGenres = genresOf(entry.slug).filter((g, i, x) => x.indexOf(g) === i).map((g) => GENRE_NAME[g]);
 const jsonLd = [
   {
@@ -67,7 +70,7 @@ const jsonLd = [
     <div class="prose frame"><Corners /><Content /></div>
     {entry.data.pr && (entry.data.category === '日主'
       ? <AffiliateCTA heading="自分のサジュを、もっと詳しく知りたいときは" text="日主でわかるのは、生まれ持った基本の気質です。恋愛のタイミングや、気になる人の気持ちなど、具体的なことは占い師に直接聞けます。" />
-      : <AffiliateCTA />)}
+      : mid ? <AffiliateCTA id1={mid.bottom} pixel={false} /> : <AffiliateCTA />)}
     {SS.includes(entry.slug) && (() => { const me = SS.indexOf(entry.slug); return (
       <nav class="pair-links reveal">
         <h2 class="cat-title">{SF[me]}とほかの日主の相性</h2>

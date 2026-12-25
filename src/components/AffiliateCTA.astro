@@ -1,12 +1,15 @@
 ---
-import { SITE } from '../data/site';
+import { SITE, withId1 } from '../data/site';
 import Corners from './Corners.astro';
-interface Props { heading?: string; text?: string }
+// id1：広告の場所の計測用（A8）。pixel：同じページですでに計測画像を読み込んでいるときは false
+interface Props { heading?: string; text?: string; id1?: string; pixel?: boolean }
 const {
   heading = 'まずは無料の範囲で、1つだけ聞いてみる',
   text = '恋愛や相性の相談が得意な占い師を選んで、気になっていることを1つ聞いてみましょう。',
+  id1,
+  pixel: showPixel = true,
 } = Astro.props;
-const url = SITE.affiliate.coconalaUrl;
+const url = withId1(SITE.affiliate.coconalaUrl, id1);
 const pixel = SITE.affiliate.coconalaPixel;
 ---
 <div class="cta frame reveal">
@@ -27,6 +30,6 @@ const pixel = SITE.affiliate.coconalaPixel;
   {url
     ? <a class="btn-cta" href={url} rel="sponsored nofollow noopener" target="_blank">無料クーポンで占い師を探す</a>
     : <span class="btn-cta is-disabled">ご案内の準備中です</span>}
-  {url && pixel && <img class="a8px" src={pixel} width="1" height="1" alt="" loading="lazy" />}
+  {url && pixel && showPixel && <img class="a8px" src={pixel} width="1" height="1" alt="" loading="lazy" />}
   <span class="note">料金や無料の条件は、ココナラ電話占いの公式サイトで最新の情報をご確認ください。</span>
 </div>

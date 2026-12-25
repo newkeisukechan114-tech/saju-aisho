@@ -1,0 +1,25 @@
+// 記事の本文中に置く、コンパクトな案内（PR）。記事の本文に <div data-cta-mid="id1の値"></div> と書くと、
+// ビルド時に src/lib/rehype-cta-mid.mjs がこの内容に置き換える。id1 は A8 の場所の計測用（半角英数字のみ）。
+// slug：その記事のスラッグ。下の案内の id1 は「slug名から作った値 + bottom」（[...slug].astro）
+export const CTA_MID = {
+  fukuenmid: {
+    slug: 'fukuen', bottom: 'fukuenbottom',
+    heading: '相手の今の気持ちは、相性だけではわかりません',
+    text: 'ふたりの縁の形はサジュで見られても、お相手が今どう思っているかや、連絡するタイミングは別のことです。迷っていることを、占い師に話して一緒に整理できます。',
+  },
+  kataomoimid: {
+    slug: 'kataomoi', bottom: 'kataomoibottom',
+    heading: '結果をもとに、どう近づくかを相談するなら',
+    text: '相性の結果は、アプローチのしかたを考えるヒントです。相手との今の距離感や、次に何をすればいいかは、状況を話して占い師に相談できます。',
+  },
+  shitsurenmid: {
+    slug: 'shitsuren-tachinaori', bottom: 'shitsurenbottom',
+    heading: '気持ちを、だれかに聞いてもらいたいときは',
+    text: '話すだけで、気持ちが少し整理できることもあります。家族や友人には話しにくいことを、占い師に聞いてもらうという方法もあります。',
+  },
+  aishowaruimid: {
+    slug: 'aisho-warui', bottom: 'aishowaruibottom',
+    heading: 'ふたりの間の「橋」を、一緒に考えてもらうなら',
+    text: 'すれ違いやすいポイントがわかったら、次はふたりの今の状況に合わせた関わり方です。気になっていることを1つ、占い師に相談できます。',
+  },
+};
